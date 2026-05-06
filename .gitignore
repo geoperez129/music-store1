@@ -1,17 +1,43 @@
+# Laravel .gitignore
+/vendor
 /node_modules
 /public/hot
 /public/storage
 /storage/*.key
-/vendor
+/storage/debugbar
 .env
 .env.backup
+.env.local
 .env.production
+.env.testing
 .phpunit.result.cache
 Homestead.json
 Homestead.yaml
-auth.json
 npm-debug.log
 yarn-error.log
-/.fleet
 /.idea
 /.vscode
+/.vagrant
+.terraform
+*.sqlite
+*.db
+.DS_Store
+coverage/
+.pytest_cache/
+*.log
+public/build/
+resources/js/
+resources/css/
+resources/sass/
+resources/scss/
+storage/logs/
+storage/framework/sessions/
+storage/framework/views/
+storage/framework/cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Composer
+composer.lock

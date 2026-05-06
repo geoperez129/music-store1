@@ -31,7 +31,7 @@ class ProductController extends Controller
                 'price' => 1299.99,
                 'old_price' => 1499.99,
                 'badge' => 'Oferta',
-                'image' => asset('images/products/guitarra1.jpg'),
+                'image' => 'https://images.unsplash.com/photo-1550985543-f47f38aee57e?w=400&h=300&fit=crop',
                 'rating' => 4.8,
                 'reviews' => 124,
                 'description' => 'Guitarra eléctrica icónica con triple pastilla single-coil. Cuerpo de aliso, mástil de arce y diapasón de palisandro. Sonido clásico y versátil.'
@@ -43,7 +43,7 @@ class ProductController extends Controller
                 'price' => 899.99,
                 'old_price' => null,
                 'badge' => null,
-                'image' => asset('images/products/bateria1.jpg'),
+                'image' => 'https://images.unsplash.com/photo-1516924962500-2b4b3b99ea02?w=400&h=300&fit=crop',
                 'rating' => 4.6,
                 'reviews' => 89,
                 'description' => 'Set de batería acústica de 5 piezas: bombo, caja, 3 toms. Incluye pedales de hi-hat y bombo, y todos los herrajes. Ideal para principiantes e intermedios.'
@@ -55,7 +55,7 @@ class ProductController extends Controller
                 'price' => 159.99,
                 'old_price' => 199.99,
                 'badge' => 'Nuevo',
-                'image' => asset('images/products/microfono1.jpg'),
+                'image' => 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=400&h=300&fit=crop',
                 'rating' => 4.9,
                 'reviews' => 215,
                 'description' => 'Micrófono vocal dinámico legendario. Patrón cardioide que aísla la fuente de sonido. Respuesta de frecuencia personalizada para voz.'
@@ -67,7 +67,7 @@ class ProductController extends Controller
                 'price' => 349.99,
                 'old_price' => null,
                 'badge' => null,
-                'image' => asset('images/products/teclado1.jpg'),
+                'image' => 'https://images.unsplash.com/photo-1587825140705-daa528d0f9c9?w=400&h=300&fit=crop',
                 'rating' => 4.7,
                 'reviews' => 156,
                 'description' => 'Teclado portátil con 61 teclas sensibles a la velocidad. 512 voces, 135 estilos de accompaniment, y funciones de aprendizaje integradas.'
@@ -79,7 +79,7 @@ class ProductController extends Controller
                 'price' => 199.99,
                 'old_price' => 249.99,
                 'badge' => 'Oferta',
-                'image' => asset('images/products/mesa1.jpg'),
+                'image' => 'https://images.unsplash.com/photo-1558664734-68b995f6f112?w=400&h=300&fit=crop',
                 'rating' => 4.5,
                 'reviews' => 78,
                 'description' => 'Mesa de mezcla analógica de 12 canales con procesador de efectos integrado. Ideal para grabaciones caseras y pequeños eventos.'
@@ -91,7 +91,7 @@ class ProductController extends Controller
                 'price' => 79.99,
                 'old_price' => null,
                 'badge' => null,
-                'image' => asset('images/products/pedal1.jpg'),
+                'image' => 'https://images.unsplash.com/photo-1493225255756-d9584f8606e9?w=400&h=300&fit=crop',
                 'rating' => 4.8,
                 'reviews' => 312,
                 'description' => 'Pedal de distorsión clásico. Sonido agresivo y sustain largo. Perfecto para rock y metal.'
